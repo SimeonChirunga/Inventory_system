@@ -128,7 +128,7 @@ void addItem(vector<InventoryItem> &inventory)
     InventoryItem newItem(name, quantity, price);
     inventory.push_back(newItem);
 
-    cout << "\n Item added successfully!\n";
+    cout << " Item added successfully!\n";
     cout << "Item: " << name << ", Quantity: " << quantity
          << ", Price: $" << fixed << setprecision(2) << price
          << ", Total: $" << newItem.calculateItemValue() << endl;

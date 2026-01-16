@@ -10,3 +10,6 @@ keyboard
 Mouse
 20
 3.200000
+sugar
+2
+56.000000
