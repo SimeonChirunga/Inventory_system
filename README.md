@@ -8,7 +8,7 @@ My purpose for writing this software was to learn key C++ concepts including cla
 
 
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/vLOQiEShS4o)
 
 # Development Environment
 

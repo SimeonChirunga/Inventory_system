@@ -13,3 +13,6 @@ Mouse
 sugar
 2
 56.000000
+bond paper
+10
+2.000000
